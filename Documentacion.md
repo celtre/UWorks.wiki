@@ -1,7 +1,7 @@
-Inicio de la documentacion relacionada con el Proyecto de desarrollo de web 3.0
+# Inicio de la documentacion relacionada con el Proyecto de desarrollo de web 3.0
 
 
-Requisitos Funcionales
+## Requisitos Funcionales
               -Permitir subida de archivos
               -Descarga de archivos
               -visualizacion de archivos
@@ -9,7 +9,7 @@ Requisitos Funcionales
               -Perfil privado
               -Grupo circulo privado
 
-          Requisitos no funcionales
+## Requisitos no funcionales
               - Baneo Automatico para una lista de palabras
               - Clasificacion de Archivos
 
