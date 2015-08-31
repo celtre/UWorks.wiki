@@ -1,0 +1,1 @@
+http://m.taringa.net/comunidades/webdesign/2573735/Aporte-PHP-Class-Sistema-de-mensajeria-para-tu-sitio.html en este link podemos encontrar una forma de hacer la mensajeria, con este ejemplo nos podenmos guiar para hacer la nuestra.
