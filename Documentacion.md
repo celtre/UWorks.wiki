@@ -31,14 +31,14 @@ Como es de esperar, en el  desarrollo de un  proyecto siempre se presentan una s
 
 
 ## Requisitos Funcionales
--El usuario debe loguearse para poder acceder a cualquier opción del sistema de información.
--El sistema almacenara contenidos en múltiples formatos.
--El sistema permitirá que el usuario subir contenido al sistema
--El sistema permitirá que el usuario busque contenido, mediante los parámetros que el sistema ofrece.
--El usuario podrá descargar los contenidos que sean de su agrado. 
--El usuario podrá seguir contenido.
--El usuario podrá tener amigos
--El usuario podrá compartir contenidos con sus amigos
+* El usuario debe loguearse para poder acceder a cualquier opción del sistema de información.
+* El sistema almacenara contenidos en múltiples formatos.
+* El sistema permitirá que el usuario subir contenido al sistema
+* El sistema permitirá que el usuario busque contenido, mediante los parámetros que el sistema ofrece.
+* El usuario podrá descargar los contenidos que sean de su agrado. 
+* El usuario podrá seguir contenido.
+* El usuario podrá tener amigos
+* El usuario podrá compartir contenidos con sus amigos
 
 ## Requisitos no funcionales
               - Baneo Automatico para una lista de palabras
