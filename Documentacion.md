@@ -2,23 +2,7 @@
 
 #Resumen Ejecutivo
 
-##¿De que trata el software?
-El software trata de facilitar a los estudiante en la búsqueda de archivos o documentos que sean de ayuda para la materia que el estudiante tenga dificultad. También se le permitirá al estudiante subir documentos y explicar o ayudar a otro estudiante en la dificultad que tenga. 
 
-##¿Cómo es el segmento de clientes?
-Nuestros clientes potenciales en este software son los estudiantes de universidades porque buscaran resolver las dudas sobre un tema y podrán ayudar a otros estudiantes con sus dificultades.
- 
-##¿Cuál su flujo de ingresos?
-El flujo de ingresos sería por la venta del software y su actualizaciones mensuales.
-
-##¿Cuales son los recursos claves del software?
-El software necesita una base de datos para almacenar la información, y acceso internet a todo el quien quiera acceder al software.
-
-##¿Cuál es la cobertura de la información del software?
-Inicialmente se tiene planificado principalmente en la Universidad Tecnológica de Bolívar. En el futuro se planea ampliar la cobertura local,  a nivel regional o nacional, dependiendo el crecimiento y la aceptación del software en el mercado.
-
-##¿Cómo se daría a conocer el software?
-Inicialmente se haría promoción por las redes sociales, y haciendo publicidad en la universidad a través de los estudiantes.
 
 
 ## Alcance
